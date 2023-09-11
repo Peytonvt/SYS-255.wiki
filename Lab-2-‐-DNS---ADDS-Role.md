@@ -20,5 +20,15 @@ This lab goes over setting up AD01, WK01, and FK01 machines. As well as configur
 ```
 hostname
 ```
+Displays name of computer being used
+```
+ping
+```
+pings the specified host until stopped
+```
+whoami
+```
+displays the effective username of the current user
+
 
 
