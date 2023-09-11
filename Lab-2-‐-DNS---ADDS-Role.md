@@ -15,3 +15,8 @@ This lab goes over setting up AD01, WK01, and FK01 machines. As well as configur
 * Create users
 * Group users (adm)
 * Join WKS01 to domain
+
+## Useful Commands:
+```hostname```
+```ping```
+
