@@ -29,6 +29,15 @@ pings the specified host until stopped
 whoami
 ```
 displays the effective username of the current user
+```
+nslookup
+```
+used to query Domain Name System to obtain the mapping between DN and IP.
+
+***
+
+Progress:
+Overall this lab went decently smoothly, I encountered an error with the user groups. I had forgetten to add a zone for the firewall, which resulted in me not being able to nslookup. After the issue was fixed everything worked fine and the rest of the lab went smoothly. 
 
 
 
