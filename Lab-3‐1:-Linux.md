@@ -25,5 +25,12 @@ This lab went over setting up our dhcp01-peyton virtual Linux machine. this invo
   -Make sure DHCP is in reverse lookup zones
 * If working WKS01 should ping dhcp01-peyton without domain specification. 
 ### Remote Access:
+* To connect to dhcp01 from wks01 using powershell perform the following,
+  -"ssh peyton@dhcp01-peyton"
+  - If successful you should be greated with a terminal from [peyton@dhcp01-peyton ~}$ 
+### Bash History:
+* To access bash_history:
+  -First connect using ssh
+  -"`ls ~`" then "`ls -la ~`"
 
 
