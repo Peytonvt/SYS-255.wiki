@@ -38,17 +38,17 @@ This lab went over setting up our dhcp01-peyton virtual Linux machine. this invo
 * This will display this bash history
 ### Linux Commands:
 ```pwd```
-(Present Working Directory) - Writes the output of the full path name of your current directory
+* (Present Working Directory) - Writes the output of the full path name of your current directory
 ```cd home```
-(Current Directory - Home) - Sets the current directory to that of the /home/ directory
+* (Current Directory - Home) - Sets the current directory to that of the /home/ directory
 ```ls -l``` 
-Lists long files and directories
+* Lists long files and directories
 ```cd ~```
-(Current Directory - Home (Shortcut)) - A Shortcut for the /home/ directory
+* (Current Directory - Home (Shortcut)) - A Shortcut for the /home/ directory
 ```mkdir <>```
-(Make Directory) - Makes a directory given the parameter]
+* (Make Directory) - Makes a directory given the parameter]
 ```sudo``` 
-(Elevates privileges) - need to be an administrator first, single command sudo
+* (Elevates privileges) - need to be an administrator first, single command sudo
 ```sudo -i```
-(Elevates privileges) - need to be an administrator first, multiple command sudo until exited from.
+* (Elevates privileges) - need to be an administrator first, multiple command sudo until exited from.
 
