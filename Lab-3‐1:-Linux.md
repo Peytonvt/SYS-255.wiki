@@ -5,4 +5,7 @@ This lab went over setting up our dhcp01-peyton virtual Linux machine. this invo
  
 ***
 ## Configuration/Steps:
-***
+
+### Configuring Networking:
+* Login using defaults
+* Check IP using `ifconfig`
