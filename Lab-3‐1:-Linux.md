@@ -6,6 +6,10 @@ This lab went over setting up our dhcp01-peyton virtual Linux machine. this invo
 ***
 ## Configuration/Steps:
 
-### Configuring Networking:
+### Configuring Networking/User:
 * Login using defaults
 * Check IP using `ifconfig`
+* Navigate to 'IPv4 Configuration'
+ -Set to "Manual"
+* Enter IP Addr, Gateway, DNS, and Hostname
+* Add username + password using, `root`, `useradd`, `passwd`, and `usermod`
