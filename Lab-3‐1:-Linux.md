@@ -10,6 +10,20 @@ This lab went over setting up our dhcp01-peyton virtual Linux machine. this invo
 * Login using defaults
 * Check IP using `ifconfig`
 * Navigate to 'IPv4 Configuration'
- -Set to "Manual"
+  -Set to "Manual"
 * Enter IP Addr, Gateway, DNS, and Hostname
 * Add username + password using, `root`, `useradd`, `passwd`, and `usermod`
+### Networking Test:
+* Under user not /Root/, ping google.com, ad01, and fw01
+* Successful = next step's
+### DNS Config:
+* Enter DNS Manager from AD01
+* Find Forward lookup zones
+* Config DHCP01 by adding A and PTR records.
+  -(New Host) assign domain to ip
+* Once done head to "Reverse Lookup Zones"
+  -Make sure DHCP is in reverse lookup zones
+* If working WKS01 should ping dhcp01-peyton without domain specification. 
+### Remote Access:
+
+
