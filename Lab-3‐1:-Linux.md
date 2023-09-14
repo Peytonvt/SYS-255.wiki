@@ -65,4 +65,10 @@ sudo
 sudo -i
 ```
 (Elevates privileges) - need to be an administrator first, multiple command sudo until exited from.
+```
+Groups
+```
+Shows the groups your user has been assigned to.
+### Success / Progress:
+Overall the lab went pretty smoothly, some linux commands and information I had known already from previous labs last year. Other things like configuring the linux networking, I had not done before. Overall the lab proved to be not to difficult or challenging. I learned some useful new concepts and commands, that I look forwards to implementing in the next labs. 
 
