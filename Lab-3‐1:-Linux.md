@@ -34,7 +34,7 @@ This lab went over setting up our dhcp01-peyton virtual Linux machine. this invo
   -"`ls ~`" then "`ls -la ~`"
 * To access bash_history file:
   -"`ls .bash_history`"
-  -"'cat .bash_history`"
+  -"`cat .bash_history`"
 * This will display this bash history
 ### Linux Commands:
 ```
