@@ -21,6 +21,7 @@ subnet 10.0.5.0 netmask 255.255.255.0 {
         option domain-name "peyton.local";
         option domain-name-servers 10.0.5.5;
         range 10.0.5.100 10.0.5.150;
+}
 ```
 * In order to confirm these changes we must, first press `esc` followed by :q to exit
 ## Starting DHCP Services:
