@@ -7,7 +7,7 @@ In todays lab we worked on disabling root user SSH login into DHCP01, this is a 
 
 # Config / Steps:
 ## Disabling SSH Root Login
-* In order to do this we need to head to the directory `/etc/ssh/sshd_config
+* In order to do this we need to head to the directory `/etc/ssh/sshd_config`
 * Using a text editor edit the `PermitRootLogin` option
 * replace `Yes` with `No`
 * This will disable root ssh access.
