@@ -16,3 +16,66 @@ This journal is a preparation for our SYS-255 upcoming assessment, which will co
 My firewall config is here > [Firewall Configuration](https://github.com/Peytonvt/SYS-255/wiki/Lab-1%E2%80%901:-Environment-Setup)
 
 The lab for the firewall is found here > [Firewall Lab](https://docs.google.com/document/d/1-XcJ2gEjgBkTEluPB4NYKCjHchag2m1UZANIAqLSLMU/edit#heading=h.23gysb7e448l)
+
+### Guide:
+  * WAN & LAN interfaces need to match there hardware addresses
+  * Firewall needs two interfaces
+  * Assign DNS
+  * Assign Default Gateway
+  * Assing IP and Subnets to interfaces
+
+## Configure Windows 10 Machine:
+
+Set everything statically (manually). Make sure workstation is set to LAN not WAN
+
+### Windows 10 Configuration:
+  * Set Hostname
+  * Set IP & Subnet
+  * Set Default Gateway
+  * Set DNS
+
+## Configure Windows Server:
+
+Again, set everything statically, like machine above. Set interfaces to LAN
+
+### Windows Server Config:
+  * Set Hostname
+  * Set IP & Subnet
+  * Set Default Gateway
+  * Set DNS
+
+## Configure Linux Machine:
+
+This is the last system before services. Interface to LAN.
+
+### Linux Config:
+
+Link to detailed Centos guide her > [Linux](https://github.com/Peytonvt/SYS-255/wiki/Lab-3%E2%80%901:-Linux)
+
+  * Make a new user - Do not user root for everything.
+
+## Configure Services:
+
+The order should be as shown below,
+  * DNS + ADDS
+  * DHCP
+  * Group Policy
+
+**DNS + ADDS:**
+
+Lab is found here > [DNS+ADDS Lab](https://docs.google.com/document/d/1p_SAaRlDF_noFukhFArUedUR1bblM1nifSaRPDSG1tY/edit#heading=h.2ijma45asmp2)
+
+Tech Journal is found here > [Journal](https://github.com/Peytonvt/SYS-255/wiki/Lab-2%E2%80%901:-DNS-&-ADDS-Role)
+
+**DHCP:**
+
+Lab can be found here > [Lab DHCP](https://docs.google.com/document/d/1xNNudD7ch0pSXqaX4MQz4uvHGico4nzwpXnDekzWbws/edit#heading=h.qg0tbd3bytvz)
+
+For other information check Tech Journal here > 
+
+  * If DHCPD service fails check `dhcpd.conf` file
+  * Dont forget to allow service in Firewall
+
+**Group Policy:**
+
+Group Policy Lab is found here > [Group Policy Lab](https://docs.google.com/document/d/1x9crY4B8ykKc1JTd3JYN8G-cKPt9YJsb_GH1wrTxhoo/edit#heading=h.qg0tbd3bytvz)
