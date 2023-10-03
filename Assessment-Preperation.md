@@ -14,4 +14,5 @@ This journal is a preparation for our SYS-255 upcoming assessment, which will co
 ## Firewall Configuration:
 
 My firewall config is here > [Firewall Configuration](https://github.com/Peytonvt/SYS-255/wiki/Lab-1%E2%80%901:-Environment-Setup)
+
 The lab for the firewall is found here > [Firewall Lab](https://docs.google.com/document/d/1-XcJ2gEjgBkTEluPB4NYKCjHchag2m1UZANIAqLSLMU/edit#heading=h.23gysb7e448l)
