@@ -34,7 +34,7 @@ The lab for the firewall is found here > [Firewall Lab](https://docs.google.com/
   * Assign Default Gateway
   * Assing IP and Subnets to interfaces
 
-## Configure Windows 10 Machine:
+## Config Windows 10 Machine:
 
 Set everything statically (manually). Make sure workstation is set to LAN not WAN
 
@@ -44,7 +44,7 @@ Set everything statically (manually). Make sure workstation is set to LAN not WA
   * Set Default Gateway
   * Set DNS
 
-## Configure Windows Server:
+## Config Windows Server:
 
 Again, set everything statically, like machine above. Set interfaces to LAN
 
@@ -54,7 +54,7 @@ Again, set everything statically, like machine above. Set interfaces to LAN
   * Set Default Gateway
   * Set DNS
 
-## Configure Linux Machine:
+## Config Linux Machine:
 
 This is the last system before services. Interface to LAN.
 
@@ -64,7 +64,7 @@ Link to detailed Centos guide her > [Linux](https://github.com/Peytonvt/SYS-255/
 
   * Make a new user - Do not user root for everything.
 
-## Configure Services:
+## Config Services:
 
 The order should be as shown below,
   * DNS + ADDS
