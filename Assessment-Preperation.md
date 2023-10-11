@@ -11,6 +11,16 @@ This journal is a preparation for our SYS-255 upcoming assessment, which will co
 # Strategy:
 * My approach for this assessment will be to configure everything statically and then approach the services last. Hopefully, this will prove for easier troubleshooting, if something were to go wrong. 
 
+# Troubleshooting Possibilities:
+* Allow RFC 1918 on PfSense
+* DHCP and ADDs can be built in parallell
+* Netmask is always `</24 , 255.255.255.0>`
+* 10.0.5.X/24 nmtui
+* systemctl restart <service>
+* firewall-cmd permanent and reload command
+* cable Vsphere adapters
+* DNS records must be refreshed
+
 ## Firewall Configuration:
 
 My firewall config is here > [Firewall Configuration](https://github.com/Peytonvt/SYS-255/wiki/Lab-1%E2%80%901:-Environment-Setup)
