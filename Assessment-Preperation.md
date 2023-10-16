@@ -65,20 +65,17 @@ Link to detailed Centos guide her > [Linux](https://github.com/Peytonvt/SYS-255/
   * Make a new user - Do not user root for everything.
 
 ## Config Services:
-
-The order should be as shown below,
+The order I will do these services in is as follows.
   * DNS + ADDS
   * DHCP
   * Group Policy
 
 **DNS + ADDS:**
-
 Lab is found here > [DNS+ADDS Lab](https://docs.google.com/document/d/1p_SAaRlDF_noFukhFArUedUR1bblM1nifSaRPDSG1tY/edit#heading=h.2ijma45asmp2)
 
 Tech Journal is found here > [Journal](https://github.com/Peytonvt/SYS-255/wiki/Lab-2%E2%80%901:-DNS-&-ADDS-Role)
 
 **DHCP:**
-
 Lab can be found here > [Lab DHCP](https://docs.google.com/document/d/1xNNudD7ch0pSXqaX4MQz4uvHGico4nzwpXnDekzWbws/edit#heading=h.qg0tbd3bytvz)
 
 For other information check Tech Journal here > 
